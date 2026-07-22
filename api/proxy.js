@@ -1,4 +1,3 @@
-// Cloudflare Worker - S3 代理（CORS 降级）
 const S3_HOST = 's3.cstcloud.cn';
 
 export default {
